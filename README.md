@@ -99,6 +99,8 @@ No accounts, no cloud servers, no subscriptions, and no tracking.
 
 Have a question, feature request, or bug report?
 
+- Visit the [Support Page & FAQ](SUPPORT.md)
+- Email: [arjundevane@gmail.com](mailto:arjundevane@gmail.com)
 - Open an issue in this repository: [GitHub Issues](https://github.com/arjundevane/read-to-me/issues)
 
 ---
