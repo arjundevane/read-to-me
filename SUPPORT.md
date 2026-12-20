@@ -2,6 +2,7 @@
 
 Need help with ReadToMe, have a feature request, or want to report a bug?
 
+- **App Store:** [ReadToMe: Text to Speech Audio](https://apps.apple.com/app/id6846792316) *(to leave feedback or a rating, tap **Settings → About → Rate ReadToMe on the App Store** in the app)*
 - **Email:** [arjundevane@gmail.com](mailto:arjundevane@gmail.com)
 - **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/arjundevane/read-to-me/issues)
 

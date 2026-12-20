@@ -1,8 +1,9 @@
 <div align="center">
   <img src="assets/app-icon.png" alt="ReadToMe App Icon" width="110" />
-  <h1>ReadToMe</h1>
-  <p><strong>Turn articles, PDFs, EPUBs, and scanned pages into private, offline spoken audio — right on your iPhone &amp; iPad.</strong></p>
+  <h1>ReadToMe — Text to Speech Audio</h1>
+  <p><strong>Read aloud articles, PDFs, EPUBs, and scanned pages as private, offline spoken audio — right on your iPhone &amp; iPad.</strong></p>
   <p>
+    <a href="https://apps.apple.com/app/id6846792316"><img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Download on the App Store" /></a>
     <img src="https://img.shields.io/badge/Platform-iOS%2018%2B%20%7C%20iPadOS%2018%2B-0A84FF?style=flat-square" alt="Platform iOS 18+" />
     <img src="https://img.shields.io/badge/Processing-100%25%20On--Device-34C759?style=flat-square" alt="100% On-Device" />
     <img src="https://img.shields.io/badge/Pricing-%244.99%20One--Time%20%7C%20No%20Subscription-5856D6?style=flat-square" alt="$4.99 One-Time | No Subscription" />
