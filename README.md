@@ -3,7 +3,7 @@
   <br /><br />
   <p>
     <a href="https://apps.apple.com/app/id6846792316"><img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Download on the App Store" /></a>
-    <img src="https://img.shields.io/badge/Version-2.0-0A84FF?style=flat-square" alt="Version 2.0" />
+    <img src="https://img.shields.io/badge/Version-2.0.261229-0A84FF?style=flat-square" alt="Version 2.0.261229" />
     <img src="https://img.shields.io/badge/Platform-iOS%2018%2B%20%7C%20iPadOS%2018%2B%20%7C%20CarPlay-0A84FF?style=flat-square" alt="Platform iOS 18+, iPadOS 18+, CarPlay" />
     <img src="https://img.shields.io/badge/Processing-100%25%20On--Device-34C759?style=flat-square" alt="100% On-Device" />
     <img src="https://img.shields.io/badge/Pricing-%244.99%20One--Time%20%7C%20No%20Subscription-5856D6?style=flat-square" alt="$4.99 One-Time | No Subscription" />
@@ -14,9 +14,9 @@
 
 ## About ReadToMe 2.0
 
-**ReadToMe** is a 100% local, serverless read-it-later, audio digest, and AI podcast app for **iPhone, iPad, and CarPlay**. Save web articles, Substack newsletters, RSS feeds, PDFs, DRM-free EPUB books, pasted notes, or scanned physical pages — and listen to a **Summary**, a **Two-Host Podcast**, or the **Full Article** using natural on-device voices.
+**ReadToMe: Offline Audio Reader** (*Articles, Podcasts & TTS*) is a 100% local, serverless read-it-later, audio digest, and AI podcast app for **iPhone, iPad, and CarPlay**. Save web articles, Substack newsletters, RSS feeds, PDFs, DRM-free EPUB books, pasted notes, or scanned physical pages — and listen to a **Summary**, a **Two-Host Podcast**, or the **Full Article** using natural on-device voices.
 
-No accounts, no developer servers, no subscriptions, and no tracking. Available in **20 languages**.
+No accounts, no developer servers, no subscriptions, and no tracking. Localized in **20 in-app languages** (English, Arabic, Bengali, Filipino, French, German, Indonesian, Italian, Japanese, Korean, Marathi, Persian, Portuguese, Russian, Spanish, Tamil, Telugu, Turkish, Urdu, and Vietnamese).
 
 ---
 
@@ -146,7 +146,7 @@ No accounts, no developer servers, no subscriptions, and no tracking. Available 
 
 Have a question, feature request, or bug report?
 
-- Visit the [Support Page & FAQ](SUPPORT.md)
+- **Support & FAQ:** [Support Page](SUPPORT.md) · [Web Page](https://arjundevane.github.io/read-to-me/SUPPORT)
 - Email: [arjundevane@gmail.com](mailto:arjundevane@gmail.com)
 - Open an issue in this repository: [GitHub Issues](https://github.com/arjundevane/read-to-me/issues)
 
